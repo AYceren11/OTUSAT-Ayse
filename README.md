@@ -44,11 +44,17 @@ Both embedded **C/C++** (for STM32/ARM Cortex-M flight software) and **C# (.NET)
 │           └── Program.cs
 ├── otusat yeni görevler/             # Haftalık STM32 OBC / COM görevleri, raporlar ve medya
 │   ├── README.md
-│   └── 1. Hafta/
+│   ├── 1. Hafta/
+│   │   ├── README.md
+│   │   ├── Hafta1_Raporu.pdf / .md
+│   │   ├── Hafta1_LED_Blink/
+│   │   ├── Hafta1_Buton_LED/
+│   │   └── medya/
+│   └── 2. Hafta/
 │       ├── README.md
-│       ├── Hafta1_Raporu.md
-│       ├── Hafta1_LED_Blink/
-│       ├── Hafta1_Buton_LED/
+│       ├── Hafta2_Raporu.pdf / .md
+│       ├── Hafta2_UART_Master/
+│       ├── Hafta2_UART_Slave_IT/
 │       └── medya/
 └── README.md
 ```
