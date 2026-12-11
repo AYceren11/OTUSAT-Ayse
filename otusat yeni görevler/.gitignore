@@ -1,0 +1,11 @@
+# Allow documentation, reports, photos, and videos inside "otusat yeni görevler"
+!*.md
+!*.jpeg
+!*.jpg
+!*.png
+!*.gif
+!*.mp4
+!*rapor*
+!*Rapor*
+!*report*
+!*Report*

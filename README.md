@@ -42,6 +42,14 @@ Both embedded **C/C++** (for STM32/ARM Cortex-M flight software) and **C# (.NET)
 │       └── csharp_test/              # .NET cross-compatibility test project
 │           ├── csharp_test.csproj
 │           └── Program.cs
+├── otusat yeni görevler/             # Haftalık STM32 OBC / COM görevleri, raporlar ve medya
+│   ├── README.md
+│   └── 1. Hafta/
+│       ├── README.md
+│       ├── Hafta1_Raporu.md
+│       ├── Hafta1_LED_Blink/
+│       ├── Hafta1_Buton_LED/
+│       └── medya/
 └── README.md
 ```
 
