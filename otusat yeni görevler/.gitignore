@@ -1,5 +1,6 @@
 # Allow documentation, reports, photos, and videos inside "otusat yeni görevler"
 !*.md
+!*.pdf
 !*.jpeg
 !*.jpg
 !*.png

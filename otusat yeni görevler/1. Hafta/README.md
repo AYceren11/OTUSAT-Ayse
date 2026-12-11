@@ -4,7 +4,7 @@
 **Donanım:** STM32F103C8T6 Blue Pill (ARM Cortex-M3, 128 KB Flash, 8 MHz HSE Kristal) + ST-Link V2 (`FW: V2J48S7`)  
 **Ortam:** STM32CubeIDE 2.2.0 • STM32CubeMX 6.18.1 • STM32CubeProgrammer v2.23.0 • STM32Cube FW_F1 V1.8.7 (HAL)
 
-> Detaylı teknik açıklamalar, tüm saat/GPIO ayarları ve kod incelemesi için: **[Hafta1_Raporu.md](./Hafta1_Raporu.md)**
+> Detaylı teknik açıklamalar, tüm saat/GPIO ayarları, fotoğraflar ve kod incelemesi için: **[Hafta1_Raporu.pdf](./Hafta1_Raporu.pdf)** | **[Hafta1_Raporu.md](./Hafta1_Raporu.md)**
 
 ---
 
@@ -12,7 +12,8 @@
 
 | Dosya / Klasör | Açıklama |
 | :--- | :--- |
-| **[Hafta1_Raporu.md](./Hafta1_Raporu.md)** | 1. Hafta kapsamlı teknik raporu (bağlantılar, CubeMX/CubeIDE ayarları, kodlar, fotoğraflar ve test sonuçları) |
+| **[Hafta1_Raporu.pdf](./Hafta1_Raporu.pdf)** | 1. Hafta kapsamlı teknik raporu (**PDF**, fotoğraflı ve baskıya/teslime hazır) |
+| **[Hafta1_Raporu.md](./Hafta1_Raporu.md)** | 1. Hafta kapsamlı teknik raporu (Markdown kaynak dosyası) |
 | **[Hafta1_LED_Blink/](./Hafta1_LED_Blink/)** | Uygulama 1: Dahili `PC13` LED'ini 500 ms periyotla yakıp söndüren proje (`.ioc`, `Src/`, `Inc/`, `.elf`) |
 | **[Hafta1_Buton_LED/](./Hafta1_Buton_LED/)** | Uygulama 2: `PA0` dahili Pull-Up buton okuma + 30 ms debounce ile `PC13` LED kontrol projesi (`.ioc`, `Src/`, `Inc/`, `.elf`) |
 | **[medya/](./medya/)** | Donanım bağlantı fotoğrafları, LED açık/kapalı test kareleri ve canlı LED Blink test videosu |
