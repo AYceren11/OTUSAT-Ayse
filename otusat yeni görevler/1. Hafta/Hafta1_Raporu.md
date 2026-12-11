@@ -5,7 +5,9 @@
 **Rapor Tarihi:** 11 Aralık 2026  
 **Hedef Donanım:** STM32F103C8T6 Blue Pill (ARM Cortex-M3, 128 KB Flash, 8 MHz HSE Kristal)  
 **Programlayıcı:** ST-Link V2 (`SN: 07290A1C8118303030303032`, `FW: V2J48S7`)  
-**Kullanılan Yazılımlar:** STM32CubeIDE 2.2.0, STM32CubeMX 6.18.1, STM32CubeProgrammer v2.23.0, STM32Cube FW_F1 V1.8.7 (HAL)
+**Kullanılan Yazılımlar:** STM32CubeIDE 2.2.0, STM32CubeMX 6.18.1, STM32CubeProgrammer v2.23.0, STM32Cube FW_F1 V1.8.7 (HAL)  
+**GitHub Deposu:** [https://github.com/AYceren11/OTUSAT-Ayse](https://github.com/AYceren11/OTUSAT-Ayse)  
+**1. Hafta Klasörü (GitHub):** [OTUSAT-Ayse / otusat yeni görevler / 1. Hafta](https://github.com/AYceren11/OTUSAT-Ayse/tree/main/otusat%20yeni%20g%C3%B6revler/1.%20Hafta)
 
 ---
 
@@ -281,7 +283,7 @@ static void MX_GPIO_Init(void)
 | ![PC13 LED Açık](medya/04_pc13_led_acik.jpeg) | ![PC13 LED Kapalı](medya/05_pc13_led_kapali.jpeg) |
 | *`Hafta1_LED_Blink` çalışırken `PC13` yeşil LED'inin yandığı an (500 ms).* | *`Hafta1_LED_Blink` çalışırken `PC13` yeşil LED'inin söndüğü an (500 ms).* |
 
-* **Test Videosu:** [LED Yanıp Sönme Videosu (`led_blink_500ms.mp4`)](medya/led_blink_500ms.mp4) — `PC13` LED'inin 500 ms periyotla canlı yanıp sönme kaydı.
+* **Test Videosu:** [LED Yanıp Sönme Videosu (`led_blink_500ms.mp4` — GitHub)](https://github.com/AYceren11/OTUSAT-Ayse/blob/main/otusat%20yeni%20g%C3%B6revler/1.%20Hafta/medya/led_blink_500ms.mp4) — `PC13` LED'inin 500 ms periyotla canlı yanıp sönme kaydı.
 
 ---
 
