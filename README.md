@@ -50,11 +50,17 @@ Both embedded **C/C++** (for STM32/ARM Cortex-M flight software) and **C# (.NET)
 │   │   ├── Hafta1_LED_Blink/
 │   │   ├── Hafta1_Buton_LED/
 │   │   └── medya/
-│   └── 2. Hafta/
+│   ├── 2. Hafta/
+│   │   ├── README.md
+│   │   ├── Hafta2_Raporu.pdf / .md
+│   │   ├── Hafta2_UART_Master/
+│   │   ├── Hafta2_UART_Slave_IT/
+│   │   └── medya/
+│   └── 3. Hafta/
 │       ├── README.md
-│       ├── Hafta2_Raporu.pdf / .md
-│       ├── Hafta2_UART_Master/
-│       ├── Hafta2_UART_Slave_IT/
+│       ├── Hafta3_Raporu.pdf / .md
+│       ├── Hafta3_SPI_I2C_UART_Sensor/
+│       ├── seri_port_ciktisi.txt
 │       └── medya/
 └── README.md
 ```
