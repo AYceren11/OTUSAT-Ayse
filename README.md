@@ -56,11 +56,18 @@ Both embedded **C/C++** (for STM32/ARM Cortex-M flight software) and **C# (.NET)
 │   │   ├── Hafta2_UART_Master/
 │   │   ├── Hafta2_UART_Slave_IT/
 │   │   └── medya/
-│   └── 3. Hafta/
+│   ├── 3. Hafta/
+│   │   ├── README.md
+│   │   ├── Hafta3_Raporu.pdf / .md
+│   │   ├── Hafta3_SPI_I2C_UART_Sensor/
+│   │   ├── seri_port_ciktisi.txt
+│   │   └── medya/
+│   └── 4. Hafta/
 │       ├── README.md
-│       ├── Hafta3_Raporu.pdf / .md
-│       ├── Hafta3_SPI_I2C_UART_Sensor/
-│       ├── seri_port_ciktisi.txt
+│       ├── Hafta4_Raporu.pdf / .md
+│       ├── Hafta4_OBC_LoRa_TX/
+│       ├── Hafta4_GS_LoRa_RX/
+│       ├── lora_canli_cikti.txt
 │       └── medya/
 └── README.md
 ```
